@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://juicewrld0330-dot.github.io/gacha-factory/sitemap.xml
